@@ -1,1 +1,1 @@
-# Arch Linux Hussar 轻骑兵
+# Arch Linux Hussar
