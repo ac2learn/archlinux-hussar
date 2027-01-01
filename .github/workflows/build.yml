@@ -25,10 +25,10 @@ jobs:
           sudo apt-get update
           # English fonts
           sudo apt-get install -y --no-install-recommends \
-            && fonts-noto-core fonts-texgyre
+            fonts-noto-core fonts-texgyre
           # CJK fonts
           sudo apt-get install -y --no-install-recommends \
-            && fonts-noto-cjk
+            fonts-noto-cjk
           # Refresh fonts cache
           sudo apt-get install -y --no-install-recommends fontconfig
           fc-cache -fv
