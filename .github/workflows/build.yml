@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
     paths:
-      - main.typ
+      - "**/*.typ"
+      - .github/workflows/build.yml
 
 permissions:
   contents: write
